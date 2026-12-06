@@ -10,7 +10,7 @@ function scheduleEmails(emails, subject, message) {
   }
 
   // * * * * *
-  // Weekday - Month - Day - Hour - Minute
+  // Minute - Hour - Day - Month - Weekday
 
   task = cron.schedule("* * * * *", async () => {
     for (const email of emails) {
