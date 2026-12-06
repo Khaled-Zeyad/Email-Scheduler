@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Email Scheduler</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Email Scheduler</h1>
+
+    <label for="emails">Emails</label>
+    <textarea id="emails" placeholder="Enter one email per line"></textarea>
+
+    <label for="subject">Subject</label>
+    <input type="text" id="subject" />
+
+    <label for="message">Message</label>
+    <textarea id="message"></textarea>
+
+    <button id="sendNow">Send Now</button>
+    <button id="schedule">Send Every Minute</button>
+
+    <p id="status"></p>
+
+    <script src="script.js"></script>
+  </body>
+</html>
